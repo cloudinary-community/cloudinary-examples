@@ -1,0 +1,6 @@
+[
+  { "resource_type": "image", "type": "upload", "public_id": "shop/side", "phash": "a050a050a050a050", "bytes": 14022 },
+  { "resource_type": "image", "type": "upload", "public_id": "shop/back", "phash": "5faf5faf5faf5faf", "bytes": 20472 },
+  { "resource_type": "image", "type": "upload", "public_id": "shop/side-web", "phash": "a050a050a050a051", "bytes": 3210 },
+  { "resource_type": "image", "type": "upload", "public_id": "shop/side-copy", "phash": "A050A050A050A050", "bytes": 13812 }
+]
